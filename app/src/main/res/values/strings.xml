@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lembrete de Hidratação 💧</string>
+
+    <!-- Textos exibidos na tela -->
+    <string name="titulo">Lembrete de Hidratação 💧</string>
+    <string name="txt_copos_inicial">Copos bebidos hoje: 0</string>
+    <string name="txt_copos">Copos bebidos hoje: %1$d</string>
+
+    <!-- Botões -->
+    <string name="btn_adicionar">Registrar copo</string>
+    <string name="btn_lembrete">Definir lembrete</string>
+
+    <!-- Mensagens do app -->
+    <string name="toast_lembrete">Lembrete configurado com sucesso!</string>
+</resources>
